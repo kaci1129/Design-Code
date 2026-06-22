@@ -1,0 +1,31 @@
+---
+description: This release renames Design-Code Cloud Provider to Design-Code Router and improves CLI and internal organization.
+keywords:
+  - roo code 3.39.3
+  - new features
+  - bug fixes
+image: /img/v3.39.3/v3.39.3.png
+---
+
+# Design-Code 3.39.3 Release Notes (2026-01-10)
+
+This release renames Design-Code Cloud Provider to Design-Code Router and improves CLI and internal organization.
+
+<img src="/img/v3.39.3/v3.39.3.png" alt="Design-Code v3.39.3 Release" width="600" />
+
+## Design-Code Router rename
+
+Design-Code now shows **Design-Code Router** anywhere the extension previously referred to the **Design-Code Cloud Provider**. The new name is meant to make the intent clearer: Design-Code Router is a router-style provider (similar in idea to other router/aggregator services), but with a **curated set of models we’ve tested with Design-Code**. ([#10560](https://github.com/kaci1129/Design-Code/pull/10560)).
+
+## QOL Improvements
+
+* **Design-Code Router naming consistency**: Updates the Design-Code Router service name and link so the UI points at the correct destination ([#10607](https://github.com/kaci1129/Design-Code/pull/10607))
+* **Design-Code Router naming consistency**: Updates router naming in shared types so labels stay consistent across the UI ([#10605](https://github.com/kaci1129/Design-Code/pull/10605))
+* **ExtensionHost organization**: Improves internal organization around mode changes and related events to help keep behavior consistent ([#10600](https://github.com/kaci1129/Design-Code/pull/10600))
+* **CLI release testing**: Adds options to build and install the CLI release locally for testing ([#10597](https://github.com/kaci1129/Design-Code/pull/10597))
+* **CLI organization**: Reorganizes the CLI file structure to make future changes easier to maintain ([#10599](https://github.com/kaci1129/Design-Code/pull/10599))
+
+## Misc Improvements
+
+* **CLI TUI**: Adds an interactive terminal UI mode to the Roo CLI ([#10480](https://github.com/kaci1129/Design-Code/pull/10480))
+
